@@ -767,40 +767,7 @@ Follow these recommendations:
 
 ---
 
-## 14. Suggested GitHub Repository Structure
-
-Organize the project so that another administrator can reproduce the lab easily.
-
-```text
-Active-Directory-Nagios-Monitoring/
-│
-├── README.md
-│
-├── configs/
-│   ├── nagios/
-│   │   ├── adds.cfg
-│   │   └── commands.cfg.example
-│   │
-│   └── nsclient/
-│       └── nsclient.ini.example
-│
-├── docs/
-│   ├── installation.md
-│   ├── nrpe-configuration.md
-│   ├── event-log-monitoring.md
-│   ├── alert-configuration.md
-│   └── troubleshooting.md
-│
-├── screenshots/
-│   ├── nagios-dashboard.png
-│   ├── ad-server-status.png
-│   ├── service-monitoring.png
-│   └── security-event-alerts.png
-│
-├── LICENSE
-│
-└── .gitignore
-```
+ 
 
 ### Repository publishing recommendations
 
